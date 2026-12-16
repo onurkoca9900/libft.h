@@ -19,3 +19,25 @@ char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
     str[i] = '\0';
     return (str);
 }
+
+
+static char fun(unsigned int i, char c)
+{
+    (void)i;
+    if (c >= 'a' && c <= 'z')
+        return (c - 32);
+    return c;
+}
+
+int main()
+{
+    const char a[] ="onUr";
+    char *res;
+
+    res = ft_strmapi(a, fun);
+    if (!res)
+        return (1);
+    printf("%s", res);
+    free(res);
+    return 0;
+}

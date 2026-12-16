@@ -28,3 +28,10 @@ char    *ft_strjoin(char const *s1, char const *s2)
     arr[len + i] = '\0';
     return (arr);
 }
+
+int main()
+{
+    char a[]="onur";
+    char b[]="koca";
+    printf("%s", ft_strjoin(a,b));
+}

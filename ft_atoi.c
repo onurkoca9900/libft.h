@@ -29,3 +29,10 @@ int	ft_atoi(const char *str)
     }
     return (sign * num);
 }
+
+int main()
+{
+    char a[]="    -232as32asd";
+    printf("%d" ,ft_atoi(a));
+
+}

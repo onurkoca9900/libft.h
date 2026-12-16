@@ -24,6 +24,7 @@ char    *ft_itoa(int n)
     int len;
     long    nb;
 
+    sign = 1;
     if (n < 0)
         sign = -1;
     len = ft_lennmb(n, sign);
@@ -38,9 +39,8 @@ char    *ft_itoa(int n)
     nb = (long)n * sign;
     while (nb > 0)
     {
-       str[len] = (nb % 10) + '0';
+       str[--len] = (nb % 10) + '0';
        nb /= 10;
-       len--;
     }
     return (str);
 }
