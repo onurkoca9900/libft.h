@@ -17,15 +17,7 @@ void	*ft_memset(void *s, int c, size_t n)
 
 int main()
 {
-	char s[5];
-	int c = 2;
-	size_t n = 3;
-	ft_memset(s, c, n);
-	size_t i = 0;
-	while (i < n)
-	{
-		printf("%d ", s[i]);
-		i++;
-	}
-	return 0;
+	char a[] = "onurkoca";
+	
+	printf("%s", (char *)ft_memset(a, 3, 4));
 }

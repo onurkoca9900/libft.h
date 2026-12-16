@@ -13,3 +13,15 @@ void    ft_bzero(void *s, size_t n)
         i++;
     }
 }
+
+int main()
+{
+    char a[] = "onurkoca";
+    size_t i = 0;
+    ft_bzero(a,3);
+    while(i < 5){
+
+                 printf("%d" , a[i]);
+                i++;
+    }
+}

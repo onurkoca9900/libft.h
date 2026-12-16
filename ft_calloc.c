@@ -14,22 +14,18 @@ void	*ft_calloc(size_t count, size_t size)
 #include <stdio.h>
 int main()
 {
-    int *arr;
-    int count;
-    int size;
-    int i;
+    char *a;
 
-    i = 0;
-    count = 4;
-    size =sizeof(int);
-    arr = ft_calloc(count,size);
-    if(arr == NULL)
-        return (1);
-    while (i < count)
+    size_t count = 4;
+    size_t size = 3;
+    size_t i = 0;
+    a = (char *)ft_calloc(count, size);
+
+    while(i < count * size)
     {
-        printf("%d", arr[i]);
+        printf("%d",a[i]);
         i++;
-    }   
-    free(arr);
-    return (0);
+    }
+    free(a);
+    return 0;
 }
