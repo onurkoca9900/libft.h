@@ -18,3 +18,14 @@ void    *ft_memcpy(void *dest, const void *src, size_t n)
     }
     return (dest);
 }
+
+
+int main()
+{   
+    char a[] = "xyz";
+    char b[] = "abcdef";
+
+    printf("%s" , (char *)ft_memcpy(a,b,7));
+
+
+}

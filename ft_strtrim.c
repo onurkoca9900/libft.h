@@ -28,3 +28,15 @@ char *ft_strtrim(char const *s1, char const *set)
     ar[i] = '\0';
     return (ar);
 }
+
+
+int main(void)
+{
+    char *a="xxxxonurkocaxxx";
+    char *b="x";
+    char *c;
+    c = ft_strtrim(a,b);
+    printf("%s ", c);
+    free(c);
+    return 0;
+}

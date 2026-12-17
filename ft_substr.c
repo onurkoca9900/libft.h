@@ -10,7 +10,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
     slen = ft_strlen(s);    
     if (start >= slen)
         {
-            ar = (char *)malloc(sizeof(char) * 1);
+            ar = (char *)malloc(1);
             if(!ar)
                 return (NULL);
             ar[0] = '\0';
@@ -18,10 +18,19 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
         }
     if (len > slen - start)
         len = slen - start;
-    
-    ar = (char *)malloc((sizeof(char) * len) + 1);
+    ar = (char *)malloc(sizeof(char) * len + 1);
     if (ar == NULL)
         return (NULL);
     ft_strlcpy(ar, s + start, len + 1);
     return (ar);
+}
+
+int main()
+{   
+    char a[] = "onurkoca";
+    
+    char *b = ft_substr(a, 3, 2);
+    printf("%s", b);
+
+
 }

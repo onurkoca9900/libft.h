@@ -30,6 +30,11 @@ void ft_lstadd_front(t_list **lst, t_list *new);
 void	*ft_memmove(void *dst, const void *src, size_t n);
 void ft_putchar_fd(char c, int fd);
 char	*ft_strchr(const char *s, int c);
+size_t  ft_strlcpy(char *dst, const char *src, size_t size);
+char *ft_strtrim(char const *s1, char const *set);
+char	*ft_strchr(const char *s, int c);
+void ft_striteri(char *s, void (*f)(unsigned int, char*));
+
 
 
 

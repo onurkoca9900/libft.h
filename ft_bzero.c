@@ -2,11 +2,11 @@
 
 void    ft_bzero(void *s, size_t n)
 {
+    size_t  i;
     unsigned char *ptr;
-    size_t i;
 
-    i = 0;  
     ptr = (unsigned char *)s;
+    i = 0;
     while (i < n)
     {
         ptr[i] = '\0';
@@ -14,14 +14,14 @@ void    ft_bzero(void *s, size_t n)
     }
 }
 
-int main()
+/*int main()
 {
     char a[] = "onurkoca";
     size_t i = 0;
-    ft_bzero(a,3);
-    while(i < 5){
-
-                 printf("%d" , a[i]);
-                i++;
+    ft_bzero(a,5);
+    while(i < 5)
+    {
+        printf("%d" , a[i]);
+        i++;
     }
-}
+}*/

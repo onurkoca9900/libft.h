@@ -12,3 +12,10 @@ char    *ft_strdup(const char *str)
     ft_memcpy(ar, str, (len + 1));
     return (ar);
 }
+
+int main()
+{ 
+    char a[] = "onurkoca";
+
+    printf("%s" , ft_strdup(a));
+}

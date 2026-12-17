@@ -24,5 +24,7 @@ void	*ft_memmove(void *dst, const void *src, size_t n)
 int main()
 {
   char str[]="abcdef";
-  printf("%s", (char *)ft_memmove(str + 2 , str , 2)); 
+  printf("%s", (char *)ft_memmove(str + 2 , str , 2));
+ 
+  
 }
