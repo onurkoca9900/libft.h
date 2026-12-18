@@ -25,6 +25,6 @@ int main()
 {
   char str[]="abcdef";
   printf("%s", (char *)ft_memmove(str + 2 , str , 2));
+  printf("%s", (char *)ft_memcpy(str + 2 , str , 2));
  
-  
 }

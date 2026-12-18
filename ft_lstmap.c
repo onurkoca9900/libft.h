@@ -32,37 +32,13 @@ void    del(void *content)
 
 void    *f(void *content)
 {
-    int *p;
 
-    p = (int *)content;
-    *p += 1;
-    return (p);
+
 }
 
 #include <stdio.h>
 
 int main()
 {
-    t_list  *head;
-    t_list  *new_head;
-    int a = 10;
-    int b = 15;
-    int c = 20;
-    int d = 25;
-
-
-    head = NULL;
-    ft_lstadd_front(&head, ft_lstnew(&a));
-    ft_lstadd_front(&head, ft_lstnew(&b));
-    ft_lstadd_front(&head, ft_lstnew(&c));
-    ft_lstadd_front(&head, ft_lstnew(&d));
     
-    new_head = NULL;
-    new_head = ft_lstmap(head, f, del);
-    
-    while (new_head)
-    {
-        printf("%d\n", *(int *)new_head->content);
-        new_head = new_head->next;
-    }
 }

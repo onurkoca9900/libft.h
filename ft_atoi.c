@@ -29,5 +29,4 @@ int main()
 {
     char a[]="    -232as32asd";
     printf("%d" ,ft_atoi(a));
-
 }

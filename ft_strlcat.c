@@ -13,7 +13,7 @@ size_t ft_strlcat(char *dst, const char *src, size_t size)
     i = 0;
     while(src[i] && (dstlen + i) < (size - 1))
     {
-        dst[len + i] = src[i];
+        dst[dstlen + i] = src[i];
         i++;
     }
     dstlen[dstlen + i] = '\0';

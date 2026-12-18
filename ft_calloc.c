@@ -14,7 +14,6 @@ void	*ft_calloc(size_t count, size_t size)
 }
 
 #include <stdio.h>
-
 int main()
 {
     char *a;
